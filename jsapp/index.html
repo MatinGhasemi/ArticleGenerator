@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>مقاله ساز</title>
+</head>
+<body dir="rtl" class="bg-deep-black text-white w-3/4 mx-auto py-20"> 
+    <div class="container">
+        <h2 class="text-2xl p-4">بخش Head</h2>
+        <div id="section-title" class="section">
+            <div>
+                <input type="text" placeholder="تگ title" name="title" id="title">
+                <input type="text" placeholder="url صفحه" name="url" id="url">
+                <select name="blogType" id="blogType" class="bg-deep-black">
+                    <option value="articles">Articles</option>
+                    <option value="tutorials">Tutorials</option>
+                </select>
+                <textarea dir="ltr" placeholder="تگ متا Description" name="description" id="description"></textarea>
+                <input type="text" placeholder="آدرس بنر صفحه" name="banner" id="banner">
+            </div>
+        </div>
+        <div class="section mt-4 section-h1">
+            <div>
+                <input type="text" placeholder="تگ H1" name="H1" id="H1">
+                <div class="p-tag-1-container">
+                    <div class="flex justify-between items-center">
+                        <p>متن های تگ P</p>
+                        <div class="flex gap-2">
+                            <div data-id="1" class="minus-p border w-8 h-8 flex pb-1 cursor-pointer items-center justify-center rounded-full">-</div>
+                            <div data-id="1" class="plus-p border w-8 h-8 flex pb-1 cursor-pointer items-center justify-center rounded-full">+</div>
+                        </div>
+                    </div>
+                    <div id="injectPoint-p-1" class="flex flex-col gap-1 mt-2">
+                        <input type="text" placeholder="متن تگ p">
+                    </div>
+                </div>
+                <textarea dir="ltr" placeholder="هرچه میخواهد دل تنگت در تگ HTML"></textarea>
+            </div>
+        </div>
+        <h2 class="text-2xl p-4">بخش Article</h2>
+        <div class="flex items-center justify-between">
+            <p>اضافه کردن h2</p>
+            <div class="flex gap-2">
+                <div id="minus-h2" class="border w-8 h-8 flex pb-1 cursor-pointer items-center justify-center rounded-full">-</div>
+                <div id="plus-h2" class="border w-8 h-8 flex pb-1 cursor-pointer items-center justify-center rounded-full">+</div>
+            </div>
+        </div>
+        <div id="injectPointH2" class="flex flex-col gap-10">
+            <div class="section mt-4 section-article">
+                <div>
+                    <div class="flex flex-col gap-4">
+                        <input type="text" placeholder="تگ H2" name="H2" id="H2">
+                        <div class="p-tag-1-container">
+                            <div class="flex justify-between items-center">
+                                <p>متن های تگ P</p>
+                                <div class="flex gap-2">
+                                    <div data-id="2" class="minus-p border w-8 h-8 flex pb-1 cursor-pointer items-center justify-center rounded-full">-</div>
+                                    <div data-id="2" class="plus-p border w-8 h-8 flex pb-1 cursor-pointer items-center justify-center rounded-full">+</div>
+                                </div>
+                            </div>
+                            <div id="injectPoint-p-2" class="flex flex-col gap-1 mt-2">
+                                <input type="text" placeholder="متن تگ p">
+                            </div>
+                        </div>
+                        <textarea dir="ltr" placeholder="هرچه میخواهد دل تنگت در تگ HTML"></textarea>
+                    </div>
+                    <div class="px-4">
+                        <div class="flex justify-between items-center">
+                            <p>اضافه کردن بخش h3</p>
+                            <div class="flex gap-2">
+                                <div data-id="1" class="minus-h3 border w-8 h-8 flex pb-1 cursor-pointer items-center justify-center rounded-full">-</div>
+                                <div data-id="1" class="plus-h3 border w-8 h-8 flex pb-1 cursor-pointer items-center justify-center rounded-full">+</div>
+                            </div>
+                        </div>
+                        <div id="injectPoint-h3-1" class="mt-4 flex flex-col gap-4"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="mt-10">
+        <div id="submitBtn" class="flex items-center justify-center bg-emerald-800 h-12 rounded-2xl gap-3">ثبت مقاله</div>
+    </div>
+    <script src="./script.js"></script>
+    <script src="./generate.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@theme{
+    --color-deep-black:#121212;
+    --color-white:#E0E0E0;
+    --color-bold-green:#2E7D32;
+    --color-shadow:#1E1E1E;
+}
+
+.section > div{
+    @apply flex flex-col gap-4
+}
+.section input,textarea{
+    @apply bg-shadow rounded-2xl shadow-shadow p-2 focus:outline-none;
+}
+.section input::placeholder,textarea::placeholder{
+    @apply text-bold-green;
+}
